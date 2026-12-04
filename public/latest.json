@@ -4,7 +4,7 @@
   "schema_version": "0.1",
   "batch_id": "2026-12-04",
   "reference_date": "2026-12-04",
-  "generated_at": "2026-12-04T09:01:31+09:00",
+  "generated_at": "2026-12-04T22:23:12+09:00",
   "batch_status": "정상 완료",
   "run_scope": {
    "dry_run": false,
@@ -13,8 +13,8 @@
     "youthcenter"
    ],
    "outcomes": {
-    "youthcenter": "성공",
-    "gov24": "성공"
+    "youthcenter": "건너뜀(오늘 이미 성공)",
+    "gov24": "건너뜀(오늘 이미 성공)"
    }
   },
   "collector_version": "0.1.0",
@@ -194,7 +194,7 @@
     "last_success_at": "2026-12-04T09:00:23+09:00",
     "attempts": 1,
     "fetched_raw": 3999,
-    "this_run": "성공"
+    "this_run": "건너뜀(오늘 이미 성공)"
    }
   },
   {
@@ -223,7 +223,7 @@
     "last_success_at": "2026-12-04T09:01:31+09:00",
     "attempts": 1,
     "fetched_raw": 10900,
-    "this_run": "성공"
+    "this_run": "건너뜀(오늘 이미 성공)"
    }
   }
  ],
